@@ -1,9 +1,10 @@
+<<<<<<< HEAD
 ## Quiz App
 A Quiz Android application 📱 built using Java ♨️ and showing best practices of 🛠️ Room
 -------------------
 
 ## ❤️ Try App
-
+---------------
 ### Get Apk [Download here](https://github.com/Bansalpatel10/Quiz-For-Fun/blob/main/app/release/app-release.apk)
 ------------
 ## ⚙️ Features
@@ -25,7 +26,7 @@ A Quiz Android application 📱 built using Java ♨️ and showing best practic
 
 ||||
 |:----------------------------------------:|:-----------------------------------------:|:-----------------------------------------: |
-| ![Imgur](screenshots/1.png) | ![Imgur](screenshots/2.png) |
+| ![Imgur](screenshots/0.png) | ![Imgur](screenshots/1.png) | ![Imgur](screenshots/2.png) |
 | ![Imgur](screenshots/3.png) | ![Imgur](screenshots/4.png) | ![Imgur](screenshots/5.png) |
 | ![Imgur](screenshots/6.png) | ![Imgur](screenshots/7.png) | ![Imgur](screenshots/8.png) |
 | ![Imgur](screenshots/9.png) | ![Imgur](screenshots/9.png) | ![Imgur](screenshots/10.png) |
@@ -40,7 +41,7 @@ A Quiz Android application 📱 built using Java ♨️ and showing best practic
 ```
 MIT License
 
-Copyright (c) 2024 Bansal Manavadariya
+Copyright (c) 2021 Manavadariya Bansal S.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -60,3 +61,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+=======
+# Quiz-For-Fun
+QuizForFun is a Java/Android app 📱 with Room/SQLite persistence. It features secure user management and a dynamic quiz engine across Math, Geo, and Lit, using 5 random questions. The scoring system is +5/-2 points. AsyncTask saves results and history asynchronously. Intent manages navigation 🧭. (245 characters)
+>>>>>>> 566586450241db2617f25f7874689641c24d7feb

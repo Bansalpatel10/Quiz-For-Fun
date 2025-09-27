@@ -3,11 +3,8 @@ A Quiz Android application 📱 built using Java ♨️ and showing best practic
 -------------------
 
 ## ❤️ Try App
-## Scan QR Code
- <img src="https://raw.githubusercontent.com/pikachu404/Quiz-App/master/screenshots/qrCodeForApk.png"
-width="200" height="200"> 
----------------
-### Get Apk [Download here](https://raw.githubusercontent.com/pikachu404/Quiz-App/master/app/release/app-release.apk)
+
+### Get Apk [Download here](https://github.com/Bansalpatel10/Quiz-For-Fun/blob/main/app/release/app-release.apk)
 ------------
 ## ⚙️ Features
 * App consists of Quiz of primarily three subject - Maths, Geography, Literature
@@ -28,7 +25,7 @@ width="200" height="200">
 
 ||||
 |:----------------------------------------:|:-----------------------------------------:|:-----------------------------------------: |
-| ![Imgur](screenshots/0.png) | ![Imgur](screenshots/1.png) | ![Imgur](screenshots/2.png) |
+| ![Imgur](screenshots/1.png) | ![Imgur](screenshots/2.png) |
 | ![Imgur](screenshots/3.png) | ![Imgur](screenshots/4.png) | ![Imgur](screenshots/5.png) |
 | ![Imgur](screenshots/6.png) | ![Imgur](screenshots/7.png) | ![Imgur](screenshots/8.png) |
 | ![Imgur](screenshots/9.png) | ![Imgur](screenshots/9.png) | ![Imgur](screenshots/10.png) |
@@ -43,7 +40,7 @@ width="200" height="200">
 ```
 MIT License
 
-Copyright (c) 2021 Sagar Khurana
+Copyright (c) 2024 Bansal Manavadariya
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

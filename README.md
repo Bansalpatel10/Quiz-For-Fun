@@ -62,6 +62,3 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 =======
-# Quiz-For-Fun
-QuizForFun is a Java/Android app 📱 with Room/SQLite persistence. It features secure user management and a dynamic quiz engine across Math, Geo, and Lit, using 5 random questions. The scoring system is +5/-2 points. AsyncTask saves results and history asynchronously. Intent manages navigation 🧭. (245 characters)
->>>>>>> 566586450241db2617f25f7874689641c24d7feb
